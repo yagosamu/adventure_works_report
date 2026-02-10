@@ -1,12 +1,12 @@
-# 🧮 Medidas DAX – AdventureWorks Power BI
+# 🧮 DAX Measures – AdventureWorks Power BI
 
-Este arquivo documenta todas as medidas DAX utilizadas no dashboard AdventureWorks.
-As medidas estão organizadas por categoria, seguindo boas práticas de modelagem tabular
-para facilitar leitura, manutenção e versionamento em GitHub.
+This file documents all DAX measures used in the AdventureWorks dashboard.
+Measures are organized by category, following tabular modeling best practices
+to facilitate reading, maintenance, and GitHub versioning.
 
 ---
 
-## 📦 Volume & Operações
+## 📦 Volume & Operations
 
 ### Quantity Sold
 ```DAX
@@ -46,7 +46,7 @@ CALCULATE ( [Total Orders], 'Calendar Lookup'[Weekend] = "Weekend" )
 
 ---
 
-## 🔄 Returns & Qualidade
+## 🔄 Returns & Quality
 
 ### Total Returns
 ```DAX
@@ -80,7 +80,7 @@ CALCULATE ( [Return Rate], 'Product Categories Lookup'[CategoryName] = "Bikes" )
 
 ---
 
-## 💰 Receita, Custo & Lucro
+## 💰 Revenue, Cost & Profit
 
 ### Average Retail Price
 ```DAX
@@ -224,7 +224,7 @@ Profit Target Gap =
 
 ---
 
-## 🧪 Simulação de Preço
+## 🧪 Price Simulation
 
 ### Adjusted Price
 ```DAX
@@ -250,7 +250,7 @@ Adjusted Profit =
 
 ---
 
-## 📊 Métricas de Contexto Global
+## 📊 Global Context Metrics
 
 ### All Orders
 ```DAX
@@ -278,7 +278,7 @@ DIVIDE ( [Total Returns], [All Returns] )
 
 ---
 
-## 👤 Medidas Condicionais (Detail View)
+## 👤 Conditional Measures (Detail View)
 
 ### Total Orders (Customer Detail)
 ```DAX
@@ -294,6 +294,6 @@ IF ( HASONEVALUE ( 'Customer Lookup'[CustomerKey] ), [Total Revenue], "-" )
 
 ---
 
-📌 **Observação**: todas as medidas seguem boas práticas de DAX, com uso consistente de
-`DIVIDE`, `CALCULATE`, `FILTER`, `ALL` e funções de inteligência temporal.
+📌 **Note**: All measures follow DAX best practices, with consistent use of
+`DIVIDE`, `CALCULATE`, `FILTER`, `ALL` and time intelligence functions.
 
